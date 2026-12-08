@@ -82,8 +82,8 @@
     -webkit-text-size-adjust: 100%;
   }
 
-  body {
-    display: flex; flex-direction: column; align-items: center; justify-content: center;
+ body {
+    display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
     min-height: 100vh; min-height: 100svh; padding: 0;
   }
 
@@ -94,6 +94,7 @@
 
   .card-shell {
     width: 100%; max-width: 440px; min-height: 100svh;
+    margin: auto 0;
     background-color: var(--ivory);
     display: flex; flex-direction: column;
     box-shadow: 0 24px 64px rgba(0, 0, 0, 0.42);
